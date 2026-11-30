@@ -60,7 +60,13 @@ The few items that are not open access are still available to you: Sapienza subs
 
 **State estimation**
 
-- [**[Sarkka_2023]**]{#ref-Sarkka_2023} S. Särkkä, L. Svensson. *Bayesian Filtering and Smoothing*, 2nd ed. Cambridge University Press, 2023. Free PDF on the author's homepage.
+- [**[Kalman_1960]**]{#ref-Kalman_1960} R. E. Kalman. "A new approach to linear filtering and prediction problems." *Journal of Basic Engineering* 82(1), 35–45, 1960. [doi:10.1115/1.3662552](https://doi.org/10.1115/1.3662552). The original paper.
+- [**[Sarkka_2023]**]{#ref-Sarkka_2023} S. Särkkä, L. Svensson. *Bayesian Filtering and Smoothing*, 2nd ed. Cambridge University Press, 2023. [Free PDF](https://users.aalto.fi/~ssarkka/pub/bfs_book_2023_online.pdf) from the authors. Chapters 3 and 6 for the Kalman filter, 7 and 8 for the nonlinear extensions, 12 for smoothing.
+- [**[Anderson_Moore_1979]**]{#ref-Anderson_Moore_1979} B. D. O. Anderson, J. B. Moore. *Optimal Filtering*. Prentice-Hall, 1979; Dover reprint, 2005. [Free PDF](https://users.cecs.anu.edu.au/~john/papers/BOOK/B02.PDF) from the authors. Chapters 3 to 6.
+- [**[Simon_2006]**]{#ref-Simon_2006} D. Simon. *Optimal State Estimation: Kalman, H∞, and Nonlinear Approaches*. Wiley, 2006. Chapters 5 and 7 (not open access).
+- [**[Bar-Shalom_2001]**]{#ref-Bar-Shalom_2001} Y. Bar-Shalom, X. R. Li, T. Kirubarajan. *Estimation with Applications to Tracking and Navigation*. Wiley, 2001. Chapter 5 and section 6.3 (not open access).
+- [**[Faragher_2012]**]{#ref-Faragher_2012} R. Faragher. "Understanding the basis of the Kalman filter via a simple and intuitive derivation." *IEEE Signal Processing Magazine* 29(5), 128–132, 2012. [doi:10.1109/MSP.2012.2203621](https://doi.org/10.1109/MSP.2012.2203621).
+- [**[Humpherys_2012]**]{#ref-Humpherys_2012} J. Humpherys, P. Redd, J. West. "A fresh look at the Kalman filter." *SIAM Review* 54(4), 801–823, 2012. [doi:10.1137/100799666](https://doi.org/10.1137/100799666).
 
 **Data-driven control and learning-based methods**
 

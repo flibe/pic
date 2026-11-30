@@ -44,6 +44,6 @@ toc: false
 | 27 | Mon 23/11 | [ID]{.part .part-id} | Weighted least squares and the Markov estimator: unbiasedness, covariance, Gauss–Markov and efficiency; residuals, bad data detection and stealthy attacks |
 | 28 | Wed 25/11 | [ID]{.part .part-id} | The maximum likelihood estimator; Gaussian noise and the Markov estimator; introduction to Bayesian estimation and the a-posteriori density |
 | 29 | Thu 26/11 | [ID]{.part .part-id} | Bayesian estimators: maximum a posteriori, conditional mean, cost functions; three worked exercises on estimation |
-| 30 | Mon 30/11 | [Wrap-up]{.part .part-gen} | Course recap, exam information, identify-then-control demo |
+| 30 | Mon 30/11 | [ID]{.part .part-id} | The Kalman filter for linear systems: assumptions, the two Gaussian facts, prediction and update, properties; two exercises |
 
 : {.schedule tbl-colwidths="[5,15,15,65]"}
