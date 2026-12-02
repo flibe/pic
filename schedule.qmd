@@ -1,15 +1,15 @@
 ---
 title: "Schedule"
-subtitle: "30 lessons of 3 hours, from 23/09 to 30/11/2026. The lessons already given are listed as they actually went; what follows is a plan, and topics keep moving between lessons as the course goes on. What a lesson actually covered is always written in the [lesson diary](lessons.qmd)."
+subtitle: "31 lessons of 3 hours, from 23/09 to 02/12/2026, listed as they actually went. What each lesson covered, with the blackboard notes and what to study, is written in the [lesson diary](lessons.qmd)."
 toc: false
 ---
 
 ```{=html}
-<div class="course-strip" role="img" aria-label="Course parts: MPC lessons 1-15, RL lessons 16-23, identification lessons 24-29, wrap-up lesson 30">
-  <div class="s-mpc">MPC</div><div class="s-rl">RL</div><div class="s-id">Identification</div><div class="s-end"></div>
+<div class="course-strip" role="img" aria-label="Course parts: MPC lessons 1-15, RL lessons 16-23, identification lessons 24-30, exercises lesson 31">
+  <div class="s-mpc">MPC</div><div class="s-rl">RL</div><div class="s-id" style="flex: 6.5">Identification</div><div class="s-end"></div>
 </div>
 <div class="strip-dates">
-  <span style="left:0">23/09</span><span style="left:51.7%">28/10</span><span style="left:78.3%">16/11</span><span style="left:96.7%">30/11</span>
+  <span style="left:0">23/09</span><span style="left:50%">28/10</span><span style="left:75.8%">16/11</span><span style="left:96.8%">02/12</span>
 </div>
 ```
 
@@ -45,5 +45,6 @@ toc: false
 | 28 | Wed 25/11 | [ID]{.part .part-id} | The maximum likelihood estimator; Gaussian noise and the Markov estimator; introduction to Bayesian estimation and the a-posteriori density |
 | 29 | Thu 26/11 | [ID]{.part .part-id} | Bayesian estimators: maximum a posteriori, conditional mean, cost functions; three worked exercises on estimation |
 | 30 | Mon 30/11 | [ID]{.part .part-id} | The Kalman filter for linear systems: assumptions, the two Gaussian facts, prediction and update, properties; two exercises |
+| 31 | Wed 02/12 | [Wrap-up]{.part .part-gen} | Exercises: MPC for a fleet of electric vehicles and for a factory with a storage; least squares for a spring; logical constraints on a charging current |
 
 : {.schedule tbl-colwidths="[5,15,15,65]"}

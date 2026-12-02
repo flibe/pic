@@ -12,6 +12,7 @@ toc: false
 ::: {.news}
 **News**
 
+- **The course is over.** The last lesson was given on 2 December 2026; the [lesson diary](lessons.qmd) collects, for every lesson, the summary, the blackboard notes and what to study. I remain available for any clarification: for any request, write to me at [liberati@diag.uniroma1.it](mailto:liberati@diag.uniroma1.it).
 - The [official exam calendar](https://docs.google.com/spreadsheets/d/1BkAWoEPz3hPWghPz1_bymiKeNsjoIpmc/edit?gid=1655048598#gid=1655048598){target="_blank" rel="noopener"} with the exam dates is online; see the [exams page](exams.qmd) for the modality and for booking.
 - Please join the [Google Class of the course](https://classroom.google.com/c/ODcwNjE0OTgyMTgz?cjc=4ae3h4ly) using only your Sapienza email (@studenti.uniroma1.it).
 :::
