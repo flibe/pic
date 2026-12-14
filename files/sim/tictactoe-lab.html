@@ -262,16 +262,16 @@
           the first games every next board is still at 0.5. Only the last board before the result moves at
           first, towards 1 or 0; the board before it moves in a later game, once that line is played again,
           and so on. With these settings the opening values leave 0.50 after about 60 to 200 games, and after
-          500 the best opening is already valued near 0.85. This one-step propagation is the price of the
+          500 the best opening is already valued near 0.9. This one-step propagation is the price of the
           temporal-difference rule, and it is what the longer backups of the next lessons speed up. Values that
           have moved are shown in blue when above 0.5 and in red when below.</li>
         <li><b>&epsilon; = 0 is not a trap here, and it is worth seeing why.</b> Forget all, set &epsilon; to zero
           and play ten thousand games against the sensible opponent: the greedy agent ends up winning <i>more</i>
-          often than with &epsilon; = 0.1, about 85% of the games against 74%. The reason is the initial value
+          often than with &epsilon; = 0.1, about 83% of the games against 73%. The reason is the initial value
           0.5: a board that leads to a loss is pulled towards 0, falls below the untried boards still at 0.5, and
           the greedy choice moves on to them. The optimistic start does the exploring, as the optimistic initial
-          estimate does in the slot machine lab. The price shows in the table: the greedy agent meets about 1300
-          boards against 2100, so it knows less of the game and would be caught out by an opponent that plays
+          estimate does in the slot machine lab. The price shows in the table: the greedy agent meets about 830
+          boards against 2000, so it knows less of the game and would be caught out by an opponent that plays
           differently.</li>
         <li><b>&epsilon; is paid for during play.</b> With a large &epsilon; the agent explores a lot, learns a wide
           table, and loses games it knew how to win, because one move in three is random. The learning curve

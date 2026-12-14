@@ -386,7 +386,7 @@ s.t. p<sub>i</sub> = u<sub>i</sub> + p<sup>pev</sup><sub>i</sub> − p<sup>res</
           very slowly. The reason is the one of Lesson 4. With a window of twenty minutes, a controller whose
           terminal cost is just the stage weight β sees almost no value in the state it leaves behind, so it
           is myopic. The right terminal cost is the value function of the unconstrained problem, the
-          x<sup>T</sup>Wx with W from the Riccati equation — here about four hundred times β — and with it the
+          x<sup>T</sup>Wx with W from the Riccati equation — here about 190 times β — and with it the
           twenty-minute controller behaves like the infinite-horizon one.</li>
       </ul>
     </div>
@@ -458,7 +458,7 @@ s.t. p<sub>i</sub> = u<sub>i</sub> + p<sup>pev</sup><sub>i</sub> − p<sup>res</
   // The scalar Riccati equation H^2 W^2 - beta H^2 W - alpha beta = 0 gives
   //     W = beta/2 + sqrt(beta^2/4 + alpha*beta/H^2),
   // which is the V_f of the lectures. With the numbers of this lab it is about
-  // four hundred times larger than beta: that is why using beta as terminal weight
+  // 190 times larger than beta: that is why using beta as terminal weight
   // leaves the storage far from its reference.
   function riccatiWeight() {
     return P.beta / 2 + Math.sqrt(P.beta * P.beta / 4 + P.alpha * P.beta / (H * H));

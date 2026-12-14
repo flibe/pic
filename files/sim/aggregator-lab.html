@@ -307,13 +307,13 @@
         vehicles connected or expected &mdash; the set PEV<sub>i|k</sub> of the lesson &mdash; starting
         from the charge they have now, and applies only the first step. The reference it uses is the one
         known at that hour: before the announcement, the stop is not in it.</p>
-      <p class="math">min &nbsp; d<sub>1</sub> &Sigma;<span class="cm">i</span> (P<span class="cm">i|k</span> &minus; P<sup>ref</sup><span class="cm">i|k</span>)<sup>2</sup> &nbsp;+&nbsp; d<sub>3</sub> &Sigma;<span class="cm">p</span> &epsilon;<span class="cm">p</span></p>
+      <p class="math">min &nbsp; &alpha;<sub>1</sub> &Sigma;<span class="cm">i</span> (P<span class="cm">i|k</span> &minus; P<sup>ref</sup><span class="cm">i|k</span>)<sup>2</sup> &nbsp;+&nbsp; &alpha;<sub>3</sub> &Sigma;<span class="cm">p</span> &epsilon;<span class="cm">p</span></p>
       <p class="math">P<span class="cm">i|k</span> = &Sigma;<span class="cm">p</span> (P<sup>ch</sup><span class="cm">i|k,p</span> &minus; P<sup>dis</sup><span class="cm">i|k,p</span>)<br>
         x<span class="cm">i+1|k,p</span> = x<span class="cm">i|k,p</span> + &eta;<sup>ch</sup> T P<sup>ch</sup><span class="cm">i|k,p</span> &minus; (1/&eta;<sup>dis</sup>) T P<sup>dis</sup><span class="cm">i|k,p</span><br>
         x<span class="cm">F<sub>p</sub>|k,p</span> &ge; x<sup>ref</sup><span class="cm">p</span> &minus; &epsilon;<span class="cm">p</span> &nbsp;&nbsp; &epsilon;<span class="cm">p</span> &ge; 0 &nbsp;&nbsp; 0 &le; x<span class="cm">i|k,p</span> &le; x<sup>max</sup><span class="cm">p</span></p>
       <p>The deadline of each driver is the relaxed constraint of the lesson: the slack
         &epsilon;<sub>p</sub> may be positive, and it is paid for in the cost with the weight
-        d<sub>3</sub>, which is what the priority slider moves. A small d<sub>3</sub> lets the controller
+        &alpha;<sub>3</sub>, which is what the priority slider moves. A small &alpha;<sub>3</sub> lets the controller
         disappoint a driver to follow the grid better; a large one makes it disappoint a driver only when
         the request cannot be met at all.</p>
       <p>Two notes on how this page differs from the blackboard. The square of the deviation is written

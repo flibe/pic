@@ -302,13 +302,13 @@
         <li><b>&epsilon; = 0.01 is slow and ends up better.</b> It needs many more pulls to try every machine
           enough times, but once the estimates are right it wastes only 1% of the pulls. In the averaged
           panel its payout curve starts well below the one of &epsilon; = 0.1 and catches up with it towards
-          the end of the thousand pulls; over 2000 pulls it puts 99% of them on the best machine against
-          94%. Which value of &epsilon; is better depends on how long you plan to play.</li>
+          the end of the thousand pulls; after 2000 pulls it is on the best machine 99% of the time, against
+          93%. Which value of &epsilon; is better depends on how long you plan to play.</li>
         <li><b>A fixed &epsilon; is not the best one can do: decrease it as the estimates settle.</b> A
           constant &epsilon; keeps paying for exploration after it has stopped being useful, which is why
           &epsilon; = 0.1 never passes 93%. Tick "let &epsilon; decrease": the agent explores a lot at first, when the
           estimates are poor, and less and less afterwards, and in the averaged panel the share of pulls on
-          the best machine climbs above 99% while the payout curve ends above both fixed values. The schedule
+          the best machine climbs to about 99% while the payout curve ends above both fixed values. The schedule
           has to go to zero slowly enough that every machine is still tried infinitely often (the sum of the
           &epsilon;<sub>t</sub> must diverge, and 1/t does): this is what guarantees that the estimates still
           converge. The argument holds because the machines do not change; with payouts that drift over

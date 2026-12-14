@@ -320,9 +320,9 @@
           waiting times are measured car by car by the simulator. The difference between the two shows
           up when one road is much busier than the other: put 1150 vehicles an hour from the west and
           100 from the south, with the rush off. With no weight on the road kept waiting, the few cars
-          from the south wait up to 430 s, because a short queue contributes little to the cost. At 0.5 the longest
-          wait falls to 195 s and even the average improves; push the weight to 3 and the worst wait
-          goes down to 165 s while the average climbs to 44 s: the trade-off of the lesson, measured.</li>
+          from the south wait up to 295 s, because a short queue contributes little to the cost. At 0.5 the longest
+          wait falls to 280 s and the average barely moves; push the weight to 3 and the worst wait
+          goes down to 270 s while the average climbs from 23 s to 36 s: the trade-off of the lesson, measured.</li>
       </ul>
     </div>
     <div>
@@ -333,7 +333,7 @@
       <p class="math">m<span class="cm">i+1|k,J</span> = max&#8239;(0,&nbsp; m<span class="cm">i|k,J</span> + v<sup>in</sup><span class="cm">J</span> T &minus; v<sup>out</sup> T g<span class="cm">i|k,J</span>)</p>
       <p class="math">min &nbsp; &Sigma;<span class="cm">i</span> &Sigma;<span class="cm">J</span> (m<span class="cm">i|k,J</span>)<sup>2</sup> &nbsp;+&nbsp; &rho; &Sigma;<span class="cm">i</span> (w&#772;<span class="cm">i|k</span>)<sup>2</sup></p>
       <p class="math">g + y + r = 1 &nbsp;&middot;&nbsp; &Sigma;<span class="cm">J</span> (g<span class="cm">i|k,J</span> + y<span class="cm">i|k,J</span>) &le; 1 &nbsp;&middot;&nbsp; r<span class="cm">i+1|k,J</span> &le; 1 &minus; g<span class="cm">i|k,J</span> &nbsp;&middot;&nbsp; y<span class="cm">i+1|k,J</span> &le; 1 &minus; r<span class="cm">i|k,J</span> &nbsp;&middot;&nbsp; g<span class="cm">i+1|k,J</span> &le; 1 &minus; y<span class="cm">i|k,J</span></p>
-      <p class="math">t<sup>y</sup><span class="cm">i+1|k,J</span> = (t<sup>y</sup><span class="cm">i|k,J</span> + T) y<span class="cm">i|k,J</span> &nbsp;&middot;&nbsp; r<span class="cm">i+1|k,J</span> &le; &lfloor; t<sup>y</sup><span class="cm">i|k,J</span> / t<sup>y,min</sup> &rfloor; + (1 &minus; y<span class="cm">i|k,J</span>)</p>
+      <p class="math">t<sup>y</sup><span class="cm">i+1|k,J</span> = (t<sup>y</sup><span class="cm">i|k,J</span> + T) y<span class="cm">i|k,J</span> &nbsp;&middot;&nbsp; r<span class="cm">i+1|k,J</span> &le; t<sup>y</sup><span class="cm">i|k,J</span> / t<sup>y,min</sup> + (1 &minus; y<span class="cm">i|k,J</span>)</p>
       <p>The second line is the safety constraint on the yellow: the timer counts how long the yellow
         has been displayed, and the light cannot turn red before that timer has reached the minimum.
         There is no minimum green: a green may end after any step, and what discourages the controller
@@ -341,9 +341,7 @@
       <p>The second term of the cost is the one of the lesson on the waiting times, in the simplest
         form that fits an intersection with two lights: w&#772;<sub>i|k</sub> is the longest time either
         road has been held at red, an upper bound over the two roads, and pushing it down keeps the
-        controller from starving the short queue.|k</sub>
-        is an upper bound of the time already spent by the cars still in the queues, and pushing the
-        bound down pushes down the longest wait. The arrivals the controller predicts are the average
+        controller from starving the short queue. The arrivals the controller predicts are the average
         rate of each road, not the arrivals that actually happen: the forecast is right on average and
         wrong at every single step, which is the normal condition of a real controller.</p>
       <p>The transition constraints, the mutual exclusion and the minimum yellow leave very few

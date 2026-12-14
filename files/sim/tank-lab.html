@@ -666,7 +666,7 @@ s.t. x<sub>i+1|k</sub> = x<sub>i|k</sub> + u<sub>i|k</sub>·T − d<sub>i|k</sub
         most 1.20, so the tank keeps emptying at 1.15 m³/min whatever the controller does, and the peak still
         has 25 minutes to run. The level will reach 7 m³, and no admissible sequence of inputs can respect the
         20 m³ limit. The feasible set is empty, and no solver can do anything about it. With the default window
-        the same controller sees the end of the peak already at 07:00 and fills the tank while it still can.</p>
+        the same controller sees the peak coming almost an hour before it starts and fills the tank while it still can.</p>
       <p>Watch the <span class="flag warn" style="margin:0">limit unreachable</span> badge appear on the MPC
         readout: it lights up while the constraint is impossible, usually a few minutes <i>before</i> the level
         actually crosses the limit.</p>

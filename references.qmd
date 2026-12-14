@@ -26,9 +26,9 @@ The few items that are not open access are still available to you: Sapienza subs
 
 **Integer programming and logical constraints**
 
-- [**[MIT_2003]**]{#ref-MIT_2003} MIT course 15.053 *Optimization Methods in Management Science*, [lecture 11](https://ocw.mit.edu/courses/sloan-school-of-management/15-053-optimization-methods-in-management-science-spring-2013/lecture-notes/MIT15_053S13_lec11.pdf) (see also lectures 10 and 11) and the [IP reference guide](https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/resources/mit15_053s13_iprefguide/).
+- [**[MIT_2003]**]{#ref-MIT_2003} MIT course 15.053 *Optimization Methods in Management Science*, [lecture 11](https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/resources/mit15_053s13_lec11/) (see also lectures 10 and 11) and the [IP reference guide](https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/resources/mit15_053s13_iprefguide/).
 - [**[Hax_1977]**]{#ref-Hax_1977} S. P. Bradley, A. C. Hax, T. L. Magnanti. [*Applied Mathematical Programming*](http://web.mit.edu/15.053/www/AMP.htm). Addison-Wesley, 1977. Chapter 9.
-- [Presentation on logical constraints and integer programming](https://www.math.cuhk.edu.hk/course_builder/1415/math3220/L2%20%28without%20solution%29.pdf).
+- [Presentation on logical constraints and integer programming](https://web.archive.org/web/20241118104209/https://www.math.cuhk.edu.hk/course_builder/1415/math3220/L2%20%28without%20solution%29.pdf).
 
 **Applications**
 
@@ -83,6 +83,6 @@ The few items that are not open access are still available to you: Sapienza subs
 ## Software and data
 
 - [Julia](https://julialang.org), [JuMP](https://jump.dev), [HiGHS](https://highs.dev).
-- [ControlSystemIdentification.jl](https://baggepinnen.github.io/ControlSystemIdentification.jl/dev/) for system identification in Julia.
+- [ControlSystemIdentification.jl](https://juliacontrol.github.io/ControlSystemIdentification.jl/dev/) for system identification in Julia.
 - [Gymnasium](https://gymnasium.farama.org) and [Stable-Baselines3](https://stable-baselines3.readthedocs.io) for RL in Python.
 - Benchmark datasets: [nonlinearbenchmark.org](https://www.nonlinearbenchmark.org).
