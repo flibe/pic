@@ -22,6 +22,10 @@ Summary of the lesson.
 **Recordings.** The lessons of this edition are not recorded. The recordings of the previous edition of the course remain available, and cover most of the same topics: you can find them on the [previous course website](https://sites.google.com/diag.uniroma1.it/liberati/home/teaching).
 :::
 
+::: {.news}
+**Errata.** The slips found in the blackboard notes are listed, with the correct reading, in the [errata of the blackboard notes](errata.qmd).
+:::
+
 ## Lesson 1 (23/09/2026): Introduction to the course and to MPC {#lesson-1}
 
 [Intro]{.part .part-gen} [MPC]{.part .part-mpc}
@@ -271,7 +275,7 @@ The second half opened the traffic case study, one intersection to begin with. T
 
 Safety adds the minimum duration of yellow. We carry a timer $t^y_{i|k,J}$ that counts how long yellow has been on, $t^y_{i+1|k,J} = (t^y_{i|k,J} + T)\,y_{i|k,J}$ — a product of a variable and a binary, which has to be linearized — and we forbid red while the timer is below the minimum with $r_{i+1|k,J} \le t^y_{i|k,J}/t^{y,min}$ — a first version of the constraint, to be checked and completed next time. At the level of the whole intersection, the lights that conflict cannot be green, or yellow, at the same time: $\sum_{J} (g_{i|k,J} + y_{i|k,J}) \le 1$.
 
-What is left is the model of what we are trying to minimize, and here there are two roads. The **aggregate model** keeps one state per light, the number of vehicles waiting, $m_{i+1|k,J} = m_{i|k,J} + v^{in}_{i|k} T - v^{out}_{i|k} T\, g_{i|k,J}$, with $m_{0|k,J}$ measured by a camera and $m \ge 0$ imposed as an approximation; average waiting times then follow from Little's law. The **detailed model** keeps position, speed and acceleration of every single vehicle, where the acceleration is a model of the driver for human-driven cars and a command for self-driving ones, and a binary $\delta_{i|k,v}$ says whether the vehicle is still in the queue, so that the waiting time grows as $w_{i+1|k,v} = (w_{i|k,v} + T)\,\delta_{i|k,v}$ and the queue length is the sum of the indicators. The cost is then either $J^m = \sum_i \sum_J m_{i|k,J}^2$ on the queues, or a term on the waiting times, where the choice made in the lesson is to minimize the *maximum* waiting time over the whole intersection, which is the quantity a driver perceives. We finish the example next time.
+What is left is the model of what we are trying to minimize, and here there are two roads. The **aggregate model** keeps one state per light, the number of vehicles waiting, $m_{i+1|k,J} = m_{i|k,J} + v^{in}_{i|k,J} T - v^{out}_{i|k,J} T\, g_{i|k,J}$, with $m_{0|k,J}$ measured by a camera and $m \ge 0$ imposed as an approximation; average waiting times then follow from Little's law. The **detailed model** keeps position, speed and acceleration of every single vehicle, where the acceleration is a model of the driver for human-driven cars and a command for self-driving ones, and a binary $\delta_{i|k,v}$ says whether the vehicle is still in the queue, so that the waiting time grows as $w_{i+1|k,v} = (w_{i|k,v} + T)\,\delta_{i|k,v}$ and the queue length is the sum of the indicators. The cost is then either $J^m = \sum_i \sum_J m_{i|k,J}^2$ on the queues, or a term on the waiting times, where the choice made in the lesson is to minimize the *maximum* waiting time over the whole intersection, which is the quantity a driver perceives. We finish the example next time.
 
 - [Blackboard notes](files/notes/lesson-14-notes.pdf){target="_blank" rel="noopener"}
 - [PEV Aggregator Lab](files/sim/aggregator-lab.html): the first half of today, running in your browser. A fleet of vehicles with their arrivals, departures and requests, a profile agreed with the grid, and one slider that moves $\alpha_3$ — from "follow the grid whatever the drivers asked" to "serve every driver and follow the grid with what is left". The relaxation $\varepsilon_p$ is what keeps the problem solvable when you ask for the impossible.

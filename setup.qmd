@@ -1,9 +1,9 @@
 ---
 title: "Software setup"
-subtitle: "Complete these steps before Lesson 4 (30/09/2026). All required software is free and open source."
+subtitle: "The software used in the course. All of it is free and open source."
 ---
 
-## Julia (MPC and identification)
+## Julia (MPC)
 
 1. Install Julia using the official installer `juliaup`, following the instructions at [julialang.org/downloads](https://julialang.org/downloads/).
 2. Open the Julia REPL and install the packages used in the course:
@@ -27,8 +27,6 @@ println(value(x), " ", value(y))   # expected: 0.0 5.0
 ```
 
 [JuMP](https://jump.dev) is the modelling language we use to write MPC problems; [HiGHS](https://highs.dev) is an open-source solver for linear, quadratic and mixed-integer problems. HiGHS is enough for the whole course. Students who want to try Gurobi can follow the optional instructions below.
-
-Packages for the identification part (such as `ControlSystemIdentification`) will be installed later in the course.
 
 ## Optional: Gurobi with a free academic licence
 
@@ -66,7 +64,7 @@ In the course code you can switch solver by changing a single line: `Model(HiGHS
 
 ## Python (reinforcement learning)
 
-For the deep RL experiments we use Python with [Gymnasium](https://gymnasium.farama.org) and [Stable-Baselines3](https://stable-baselines3.readthedocs.io). Instructions will be given before the RL part starts (26/10).
+Optional, for those who want to experiment with deep RL on their own: Python with [Gymnasium](https://gymnasium.farama.org) and [Stable-Baselines3](https://stable-baselines3.readthedocs.io).
 
 ## Editor
 

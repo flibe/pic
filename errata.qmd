@@ -1,0 +1,61 @@
+---
+title: "Errata of the blackboard notes"
+subtitle: "Slips found in the blackboard notes linked in the [lesson diary](lessons.qmd), with the correct reading. The summaries in the diary already use the corrected form."
+toc-title: "Lessons"
+---
+
+Each entry gives the page of the PDF of the blackboard notes, what is written there and how it has to be read. If you find a slip that is not listed here, please write to me.
+
+## Lesson 2
+
+[Blackboard notes](files/notes/lesson-02-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 17**, target function of the tank. The sum is written $\sum_{i=0}^{N}$. The controls of the window are $u_{0|k}, \dots, u_{N-1|k}$, so the sum runs up to $N-1$: read $\sum_{i=0}^{N-1}$, as in the general MPC problem of lesson 3.
+
+## Lesson 3
+
+[Blackboard notes](files/notes/lesson-03-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 2**, linear system in continuous time. The output equation is written $y(t) = C\,x(t) + B\,u(t)$. Read $y(t) = C\,x(t) + D\,u(t)$, as in the discrete-time model on the same page.
+
+## Lesson 8
+
+[Blackboard notes](files/notes/lesson-08-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 5**, tail of the optimal sequence. The optimal sequence is written $\{u^*_{0|k}, u^*_{1|k}, \dots, u^*_{N|k}\}$. Its last element is $u^*_{N-1|k}$: read $\mathbf{u}^*_k = \{u^*_{0|k}, u^*_{1|k}, \dots, u^*_{N-1|k}\}$ and, for the candidate sequence, $\tilde{\mathbf{u}}_{k+1} = \{u^*_{1|k}, \dots, u^*_{N-1|k}, u_f\}$.
+
+## Lesson 10
+
+[Blackboard notes](files/notes/lesson-10-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 3**, assumptions. The second assumption is written $\ell(0,0) > 0$. Read $\ell(0,0) = 0$ and $\ell(x,u) > 0$ for every $(x,u) \neq (0,0)$, that is, $\ell$ positive definite, as stated in lesson 9. In the same way, $V_f > 0$ stands for $V_f$ positive definite: $V_f(0) = 0$ and $V_f(x) > 0$ for every $x \neq 0$.
+
+## Lesson 13
+
+[Blackboard notes](files/notes/lesson-13-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 1**, depreciation cost of the storage. The cost is written with the powers exchanged with the grid, $C^{depr}\,(P^{IN}_{i|k} + P^{OUT}_{i|k})\,T$. The energy that ages the storage is the one it charges and discharges: read $J^{depr} = \sum_{i=0}^{N-1} C^{depr}\,\big(P^{ch,ESS}_{i|k} + P^{dis,ESS}_{i|k}\big)\,T$, as on page 14 of lesson 12.
+- **Page 3**, value of the terminal state. The subscript of the terminal state is written $k|N$. Read $x_{N|k}$.
+- **Page 7**, target function with the terminal term. The last term is written $+\,\alpha_4\, x_{N|k}$. The energy left in the storage at the end of the window is a value, and it enters the function to be minimized with a minus sign, as on page 3: read $-\,\alpha_4\, x_{N|k}$.
+- **Page 17**, indicator constraints of the vehicles. The constraint on the discharging power is written with $\delta^{ch}$. Read $P^{dis}_{i|k,p} \le |P^{min}_p|\;\delta^{dis}_{i|k,p}$.
+
+## Lesson 14
+
+[Blackboard notes](files/notes/lesson-14-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 2**, objective function of the aggregator. In the term for the vehicles that leave after the end of the window, $F_p > k+N$, the state is written $x_{F_p,p}$, which is not a variable of the problem. Read $\sum_{p:\,F_p > k+N} \big(x_{N|k,p} - x^{ref}_p\big)^2$, the state at the end of the window.
+- **Page 9**, forbidden transitions of the lights. The range is written $i = 0, 1, \dots, N-1$. The constraints involve the step $i+1$, and the lights are defined for $i = 0, \dots, N-1$: read $i = 0, 1, \dots, N-2$.
+- **Page 12**, minimum duration of the yellow. The constraint $r_{i+1|k,J} \le t^y_{i|k,J}/t^{y,min}$, marked "check if it works", is a first version. The complete constraint is on page 4 of lesson 15: $r_{i+1|k,J} \le t^y_{i|k,J}/t^{y,min}_J + (1 - y_{i|k,J})$.
+- **Page 15**, queue dynamics. The rates of the vehicles arriving and departing are written without the index of the light. They are those of queue $J$: read $v^{IN}_{i|k,J}$ and $v^{OUT}_{i|k,J}$.
+
+## Lesson 15
+
+[Blackboard notes](files/notes/lesson-15-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 6**, linearization of the product $p = a\,b$, second constraint. Read $a - M\,(1-b) \le p \le a + M\,(1-b)$, with $M$ a constant large enough to make the constraint irrelevant when $b = 0$, for instance $M \ge \max(|\underline{a}|, |\bar{a}|)$. The factors written after $M$ are not part of the constraint.
+
+## Lesson 16
+
+[Blackboard notes](files/notes/lesson-16-notes.pdf){target="_blank" rel="noopener"}
+
+- **Page 6**, workload of a workstation. The sum is written with $e_{i|k,t}$. The workload of workstation $w$ counts the tasks running on $w$: read $W^{min}_w \le \sum_{t:\, w \in \mathcal{W}_t} e_{i|k,t,w} \le W^{max}_w$.
