@@ -361,17 +361,21 @@ s.t. p<sub>i</sub> = u<sub>i</sub> + p<sup>pev</sup><sub>i</sub> − p<sup>res</
     <div class="panel">
       <h2>What to notice</h2>
       <ul>
-        <li><b>The peak, not the energy.</b> The storage does not create energy: over the day the area takes
-          from the grid roughly what it consumes either way. What changes is the <i>peak</i>, and that is what
+        <li><b>The peak, not the energy.</b> The storage does not create energy: over the day the net energy
+          exchanged with the grid changes only by what is left in the storage at the end. What changes is the <i>peak</i>, and that is what
           the connection is sized on and what the capacity tariff charges.</li>
         <li><b>Charging before the rush.</b> In the ordinary day the controller fills the storage during the
           hours of sun and empties it in the evening, when the vehicles arrive and the photovoltaic is gone.
-          It can do that only because the forecasts are inside its window.</li>
-        <li><b>The window has to span the event.</b> With N = 20 steps the controller sees twenty minutes
-          ahead, which is not enough to prepare for an evening that lasts two hours. Push N up and watch the
-          preparation start earlier and the peak drop.</li>
-        <li><b>Without the forecast there is no anticipation.</b> Untick the forecast box: the controller then
-          assumes the present demand will persist, and reacts instead of preparing.</li>
+          It does so by flattening the power at the point of connection: the surplus of the sun goes into
+          the storage and comes back in the evening.</li>
+        <li><b>How far the window sees.</b> With N = 20 steps the controller sees twenty minutes
+          ahead, much less than an evening that lasts two hours. Push N up and watch the plan drawn over the
+          window reach further. With the settings the page opens with the peak does not change, because at the
+          peak of the day the storage is already discharging at its power limit, whatever the window.</li>
+        <li><b>Without the forecast.</b> Untick the forecast box: the controller then
+          assumes the present demand will persist over the whole window. With a window of twenty minutes the
+          result hardly changes; with a long window the wrong forecast costs: on the cloudy day with N = 90 the
+          peak rises from about 10.5 to 13 kW.</li>
         <li><b>Storage size and power.</b> A larger capacity is useless if the power limit is small, and the
           other way round: try moving the two sliders in opposite directions.</li>
         <li><b>The energy reference is a soft wish, and you can price it.</b> β decides how hard the storage
